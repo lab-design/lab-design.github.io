@@ -7,7 +7,7 @@ bib: |
   @article{BagheriETAL2019,
     author = {Hamid Bagheri and Usha Muppirala and Rick E. Masonbrink and Andrew J. Severin and Hridesh Rajan},
     title = {Shared data science infrastructure for genomics data},
-    journal = {{BMC} Bioinform.},
+    journal = {BMC Bioinformatics},
     volume = {20},
     number = {1},
     pages = {436:1--436:13},

@@ -7,7 +7,7 @@ bib: |
   @article{KhairunnesaNguyenNguyenRajan2017,
     author = {Khairunnesa, Samantha Syeda and Hoan Anh Nguyen and Tien N. Nguyen and Hridesh Rajan},
     title = {Exploiting Implicit Beliefs to Resolve Sparse Usage Problem in Usage-based Specification Mining},
-    journal = {Proc. {ACM} Program. Lang.},
+    journal = {Proceedings of the ACM on Programming Languages (PACMPL), OOPSLA},
     volume = {1},
     number = {{OOPSLA}},
     pages = {83:1--83:29},

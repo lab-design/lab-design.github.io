@@ -7,7 +7,7 @@ bib: |
   @article{AhmedIslamRajan2022,
     author = {Shibbir Ahmed and Md Johirul Islam and Hridesh Rajan},
     title = {Semantics and Anomaly Preserving Sampling Strategy for Large-Scale Time Series Data},
-    journal = {Trans. Data Sci.},
+    journal = {ACM/IMS Transactions on Data Science (TDS)},
     volume = {2},
     number = {4},
     pages = {41:1--41:25},

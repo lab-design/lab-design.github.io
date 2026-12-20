@@ -7,7 +7,7 @@ bib: |
   @article{BatoleETAL2026,
     author = {Fraol Batole and Ruchira Manke and Robert Dyer and Tien N. Nguyen and Hridesh Rajan},
     title = {Typestate-based Fault Localization of API Usage Violations in a Deep Learning Program},
-    journal = {{IEEE} Trans. Software Eng.},
+    journal = {IEEE Transactions on Software Engineering (TSE)},
     volume = {52},
     number = {3},
     pages = {1000--1014},

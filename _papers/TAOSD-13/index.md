@@ -9,7 +9,7 @@ bib: |
     author = {Robert Dyer and Hridesh Rajan and Yuanfang Cai},
     title = {Language Features for Software Evolution and Aspect-oriented
            Interfaces: An Exploratory Study},
-    journal = {{LNCS} Trans. Aspect Oriented Softw. Dev.},
+    journal = {LNCS Transactions on Aspect-Oriented Software Development},
     volume = {10},
     pages = {148--183},
     year = {2013},

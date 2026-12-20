@@ -7,7 +7,7 @@ bib: |
   @article{GriswoldETAL2006,
     author = {William G. Griswold and Kevin J. Sullivan and Yuanyuan Song and Macneil Shonle and Nishit Tewari and Yuanfang Cai and Hridesh Rajan},
     title = {Modular Software Design with Crosscutting Interfaces},
-    journal = {{IEEE} Softw.},
+    journal = {IEEE Software},
     volume = {23},
     number = {1},
     pages = {51--60},

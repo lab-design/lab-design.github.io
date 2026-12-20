@@ -7,7 +7,7 @@ bib: |
   @article{DyerNarayanappaRajan2006,
     author = {Robert Dyer and Harish Narayanappa and Hridesh Rajan},
     title = {Nu: preserving design modularity in object code},
-    journal = {{ACM} {SIGSOFT} Softw. Eng. Notes},
+    journal = {ACM SIGSOFT Software Engineering Notes},
     volume = {31},
     number = {6},
     pages = {1--2},

@@ -7,9 +7,7 @@ bib: |
   @inproceedings{BagherzadehRajanLeavens2010,
     author = {Mehdi Bagherzadeh and Hridesh Rajan and Gary T. Leavens},
     title = {Translucid Contracts for Aspect-oriented Interfaces},
-    booktitle = {FOAL: Workshop on Foundations of Aspect-Oriented Languages workshop},
-    location = {Rennes and St. Malo, France},
-    month = {March},
+    booktitle = {Workshop on Foundations of Aspect-Oriented Languages (FOAL), Rennes and Saint-Malo, France},
     year = {2010},
     entrysubtype = {workshop},
     abstract = {

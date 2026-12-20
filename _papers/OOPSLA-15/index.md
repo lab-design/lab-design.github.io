@@ -7,7 +7,7 @@ bib: |
   @inproceedings{UpadhyayaRajan2015,
     author = {Ganesha Upadhyaya and Hridesh Rajan},
     title = {Effectively Mapping Linguistic Abstractions for Message-passing Concurrency to Threads on the Java Virtual Machine},
-    booktitle = {Proceedings of the ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications, OOPSLA, part of SPLASH, Pittsburgh, USA},
+    booktitle = {30th ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), Pittsburgh, USA},
     pages = {840--859},
     year = {2015},
     publisher = {{ACM}},

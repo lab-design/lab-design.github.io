@@ -7,7 +7,7 @@ bib: |
   @article{ImtiazSinghBatoleRajan2025,
     author = {Sayem Mohammad Imtiaz and Astha Singh and Fraol Batole and Hridesh Rajan},
     title = {IRepair: An Intent-Aware Approach to Repair Data-Driven Errors in Large Language Models},
-    journal = {Proc. {ACM} Softw. Eng.},
+    journal = {Proceedings of the ACM on Software Engineering (PACMSE), FSE},
     volume = {2},
     number = {{FSE}},
     pages = {1226--1248},

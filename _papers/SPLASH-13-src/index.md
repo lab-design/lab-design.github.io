@@ -7,9 +7,7 @@ bib: |
   @inproceedings{Dyer2013a,
     author = {Robert Dyer},
     title = {Task Fusion: Improving Utilization of Multi-user Clusters},
-    booktitle = {SPLASH},
-    location = {Indianapolis, IN, USA},
-    month = {October},
+    booktitle = {ACM Conference on Systems, Programming, and Applications: Software for Humanity (SPLASH), Indianapolis, USA},
     year = {2013},
     entrysubtype = {conference},
     abstract = {

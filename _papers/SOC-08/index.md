@@ -7,7 +7,7 @@ bib: |
   @article{RajanHosamani2008,
     author = {Hridesh Rajan and Mahantesh Hosamani},
     title = {Tisa: Toward Trustworthy Services in a Service-Oriented Architecture},
-    journal = {{IEEE} Trans. Serv. Comput.},
+    journal = {IEEE Transactions on Services Computing (TSC)},
     volume = {1},
     number = {4},
     pages = {201--213},

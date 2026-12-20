@@ -7,7 +7,7 @@ bib: |
   @inproceedings{MaddoxLongRajan2018,
     author = {Jackson Maddox and Yuheng Long and Hridesh Rajan},
     title = {Large-scale Study of Substitutability in the Presence of Effects},
-    booktitle = {Proceedings of the ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering, ESEC/SIGSOFT FSE, Lake Buena Vista, USA},
+    booktitle = {26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Lake Buena Vista, USA},
     pages = {528--538},
     year = {2018},
     publisher = {{ACM}},

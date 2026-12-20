@@ -7,7 +7,7 @@ bib: |
   @article{SullivanETAL2009,
     author = {Kevin J. Sullivan and William G. Griswold and Hridesh Rajan and Yuanyuan Song and Yuanfang Cai and Macneil Shonle and Nishit Tewari},
     title = {Modular Aspect-Oriented Design with XPIs},
-    journal = {{ACM} Trans. Softw. Eng. Methodol.},
+    journal = {ACM Transactions on Software Engineering and Methodology (TOSEM)},
     volume = {20},
     number = {2},
     pages = {5:1--5:42},

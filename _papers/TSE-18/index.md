@@ -7,7 +7,7 @@ bib: |
   @article{UpadhyayaRajan2018b,
     author = {Ganesha Upadhyaya and Hridesh Rajan},
     title = {On Accelerating Source Code Analysis At Massive Scale},
-    journal = {{IEEE} Trans. Software Eng.},
+    journal = {IEEE Transactions on Software Engineering (TSE)},
     volume = {44},
     number = {7},
     pages = {669--688},

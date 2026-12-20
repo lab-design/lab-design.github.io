@@ -7,7 +7,7 @@ bib: |
   @article{BagheriSeverinRajan2020,
     author = {Hamid Bagheri and Andrew J. Severin and Hridesh Rajan},
     title = {Detecting and correcting misclassified sequences in the large-scale public databases },
-    journal = {Bioinform.},
+    journal = {Bioinformatics},
     volume = {36},
     number = {18},
     pages = {4699--4705},

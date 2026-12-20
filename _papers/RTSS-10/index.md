@@ -7,7 +7,7 @@ bib: |
   @inproceedings{SondagRajan2010,
     author = {Tyler Sondag and Hridesh Rajan},
     title = {A More Precise Abstract Domain For Multi-level Caches for Tighter {WCET} Analysis},
-    booktitle = {Proceedings of the 31st IEEE Real-Time Systems Symposium, RTSS, San Diego, California, USA},
+    booktitle = {31st IEEE Real-Time Systems Symposium (RTSS), San Diego, USA},
     pages = {395--404},
     year = {2010},
     publisher = {{IEEE} Computer Society},

@@ -7,9 +7,7 @@ bib: |
   @inproceedings{Rajan2007a,
     author = {Hridesh Rajan},
     title = {Design Pattern Implementations in Eos},
-    booktitle = {PLoP, Conference on Pattern Languages of Programs},
-    location = {Monticello, IL},
-    month = {September},
+    booktitle = {Conference on Pattern Languages of Programs (PLoP), Monticello, USA},
     year = {2007},
     entrysubtype = {conference},
     abstract = {

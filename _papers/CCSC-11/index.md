@@ -7,7 +7,7 @@ bib: |
   @article{SondagPokornyRajan2011,
     author = {Tyler Sondag and Kian L. Pokorny and Hridesh Rajan},
     title = {Frances-A: A Tool for Architecture Level Program Visualization},
-    journal = {J. Comput. Sci. Coll.},
+    journal = {Journal of Computing Sciences in Colleges},
     volume = {26},
     number = {5},
     pages = {283--292},

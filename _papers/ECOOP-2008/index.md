@@ -7,7 +7,7 @@ bib: |
   @inproceedings{RajanLeavens2008a,
     author = {Hridesh Rajan and Gary T. Leavens},
     title = {Ptolemy: A Language with Quantified, Typed Events},
-    booktitle = {ECOOP - Object-Oriented Programming, 22nd European Conference, Paphos, Cyprus},
+    booktitle = {22nd European Conference on Object-Oriented Programming (ECOOP), Paphos, Cyprus},
     volume = {5142},
     series = {Lecture Notes in Computer Science},
     pages = {155--179},

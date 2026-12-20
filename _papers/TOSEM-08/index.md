@@ -7,7 +7,7 @@ bib: |
   @article{RajanSullivan2009,
     author = {Hridesh Rajan and Kevin J. Sullivan},
     title = {Unifying Aspect- and Object-Oriented Design},
-    journal = {{ACM} Trans. Softw. Eng. Methodol.},
+    journal = {ACM Transactions on Software Engineering and Methodology (TOSEM)},
     volume = {19},
     number = {1},
     pages = {3:1--3:41},

@@ -8,7 +8,7 @@ bib: |
   @inproceedings{LongLiuRajan2016,
     author = {Yuheng Long and Yu David Liu and Hridesh Rajan},
     title = {First-Class Effect Reflection for Effect-Guided Programming},
-    booktitle = {Proceedings of the ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications, OOPSLA, part of SPLASH, Amsterdam, The Netherlands},
+    booktitle = {31st ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA), Amsterdam, The Netherlands},
     pages = {820--837},
     year = {2016},
     publisher = {{ACM}},

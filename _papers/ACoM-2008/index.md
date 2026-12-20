@@ -7,10 +7,8 @@ bib: |
   @inproceedings{Rajan2008,
     author = {Hridesh Rajan},
     title = {Mining Software Repositories for Evaluating Software Engineering Properties of Language Designs},
-    booktitle = {2nd Workshop on Assessment of Contemporary Modularization Techniques (ACoM.08)},
+    booktitle = {2nd Workshop on Assessment of Contemporary Modularization Techniques (ACoM), Nashville, USA},
     year = {2008},
-    month = {October},
-    location = {Nashville, TN},
     entrysubtype = {workshop},
     abstract = {
       Improved separation of concern is important for dealing with increasing

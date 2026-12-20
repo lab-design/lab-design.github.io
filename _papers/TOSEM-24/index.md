@@ -7,7 +7,7 @@ bib: |
   @article{MankeWardatKhomhRajan2024,
     author = {Ruchira Manke and Mohammad Wardat and Foutse Khomh and Hridesh Rajan},
     title = {Leveraging Data Characteristics for Bug Localization in Deep Learning Programs},
-    journal = {{ACM} Trans. Softw. Eng. Methodol.},
+    journal = {ACM Transactions on Software Engineering and Methodology (TOSEM)},
     volume = {34},
     number = {6},
     pages = {157:1--157:29},

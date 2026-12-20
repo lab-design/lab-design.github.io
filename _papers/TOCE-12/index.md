@@ -7,7 +7,7 @@ bib: |
   @article{SondagPokornyRajan2012,
     author = {Tyler Sondag and Kian L. Pokorny and Hridesh Rajan},
     title = {Frances: A Tool For Understanding Computer Architecture and Assembly Language},
-    journal = {{ACM} Trans. Comput. Educ.},
+    journal = {ACM Transactions on Computing Education (TOCE)},
     volume = {12},
     number = {4},
     pages = {14:1--14:31},

@@ -7,7 +7,7 @@ bib: |
   @inproceedings{WardatLeRajan2021,
     author = {Mohammad Wardat and Wei Le and Hridesh Rajan},
     title = {DeepLocalize: Fault Localization for Deep Neural Networks},
-    booktitle = {43rd IEEE/ACM International Conference on Software Engineering, ICSE, Madrid, Spain},
+    booktitle = {43rd IEEE/ACM International Conference on Software Engineering (ICSE), Madrid, Spain},
     pages = {251--262},
     year = {2021},
     publisher = {{IEEE}},

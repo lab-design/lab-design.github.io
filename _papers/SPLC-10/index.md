@@ -7,7 +7,7 @@ bib: |
   @inproceedings{BaelenCaiDyerRajan2010,
     author = {Warren Baelen and Yuanfang Cai and Robert Dyer and Hridesh Rajan},
     title = {Feature Volatility Assessment},
-    booktitle = {Software Product Lines - 14th International Conference, SPLC, Jeju Island, South Korea},
+    booktitle = {14th International Conference on Software Product Lines (SPLC), Jeju Island, South Korea},
     pages = {33--34},
     year = {2010},
     publisher = {Lancaster University},

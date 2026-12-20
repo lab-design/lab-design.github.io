@@ -7,7 +7,7 @@ bib: |
   @article{KhairunnesaETAL2023,
     author = {Khairunnesa, Samantha Syeda and Shibbir Ahmed and Sayem Mohammad Imtiaz and Hridesh Rajan and Gary T. Leavens},
     title = {What Kinds of Contracts Do ML APIs Need?},
-    journal = {Empir. Softw. Eng.},
+    journal = {Empirical Software Engineering (EMSE)},
     volume = {28},
     number = {6},
     pages = {142},

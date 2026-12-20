@@ -7,7 +7,7 @@ bib: |
   @article{PokornySondagRajan2010,
     author = {Kian L. Pokorny and Tyler Sondag and Hridesh Rajan},
     title = {Connecting high-level programming constructs to assembly language using Frances: tutorial presentation},
-    journal = {J. Comput. Sci. Coll.},
+    journal = {Journal of Computing Sciences in Colleges},
     volume = {25},
     number = {5},
     pages = {282--283},

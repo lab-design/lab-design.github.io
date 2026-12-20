@@ -7,7 +7,7 @@ bib: |
   @inproceedings{DyerRajanNguyen2013,
     author = {Robert Dyer and Hridesh Rajan and Tien N. Nguyen},
     title = {Declarative Visitors to Ease Fine-grained Source Code Mining with Full History on Billions of {AST} Nodes},
-    booktitle = {Generative Programming: Concepts and Experiences, GPCE, Indianapolis, USA - October 27 - 28},
+    booktitle = {12th International Conference on Generative Programming: Concepts and Experiences (GPCE), Indianapolis, USA},
     pages = {23--32},
     year = {2013},
     publisher = {{ACM}},

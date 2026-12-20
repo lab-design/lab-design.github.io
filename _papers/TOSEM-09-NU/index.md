@@ -7,7 +7,7 @@ bib: |
   @article{DyerRajan2010,
     author = {Robert Dyer and Hridesh Rajan},
     title = {Supporting Dynamic Aspect-oriented Features},
-    journal = {{ACM} Trans. Softw. Eng. Methodol.},
+    journal = {ACM Transactions on Software Engineering and Methodology (TOSEM)},
     volume = {20},
     number = {2},
     pages = {7:1--7:34},

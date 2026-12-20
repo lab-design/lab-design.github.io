@@ -7,7 +7,7 @@ bib: |
   @article{BagherzadehDyerFernandoSa2016,
     author = {Mehdi Bagherzadeh and Robert Dyer and Rex D. Fernando and Jos{\'{e}} S{\'{a}}nchez and Hridesh Rajan},
     title = {Modular reasoning in the presence of event subtyping},
-    journal = {{LNCS} Trans. Modul. Compos.},
+    journal = {LNCS Transactions on Modularity and Composition},
     volume = {1},
     pages = {167--223},
     year = {2016},
