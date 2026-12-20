@@ -7,7 +7,7 @@ bib: |
   @article{DyerNguyenRajanNguyen2015c,
     author = {Robert Dyer and Hoan Anh Nguyen and Hridesh Rajan and Tien N. Nguyen},
     title = {Boa: Ultra-Large-Scale Software Repository and Source-Code Mining},
-    journal = {{ACM} Trans. Softw. Eng. Methodol.},
+    journal = {ACM Transactions on Software Engineering and Methodology (TOSEM)},
     volume = {25},
     number = {1},
     pages = {7:1--7:34},
